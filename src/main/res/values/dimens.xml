@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="login_input_width_1">240.0dp</dimen>
+    <dimen name="login_input_width_2">100.0dp</dimen>
+    <dimen name="login_input_height">50.0dp</dimen>
+    <dimen name="my_portrait_size">36.0dp</dimen>
+    <dimen name="friend_portrait_size">48.0dp</dimen>
+    <dimen name="portrait_margin_vertical">5.0dp</dimen>
+    <dimen name="portrait_text_margin">10.0dp</dimen>
+    <dimen name="screen_padding_horizontal">6.0dp</dimen>
+    <dimen name="screen_padding_vertical">6.0dp</dimen>
+    <dimen name="setttings_big">20.0sp</dimen>
+    <dimen name="setttings_small">13.0sp</dimen>
+    <dimen name="setttings_screen_padding">10.0sp</dimen>
+    <dimen name="setttings_icon_text_padding">16.0sp</dimen>
+    <dimen name="setttings_item_padding">16.0sp</dimen>
+    <dimen name="setttings_item_vertical_margin">4.0sp</dimen>
+</resources>

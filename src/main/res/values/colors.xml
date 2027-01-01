@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="base_bg_color">#e7f1fe</color>
+    <color name="blue_color">#0000ff</color>
+    <color name="black">#000000</color>
+    <color name="white">#ffffff</color>
+    <color name="gray">#6c6c6c</color>
+    <color name="brown">#616130</color>
+    <color name="font_blue">#315ca3</color>
+    <color name="font_gray">#838583</color>
+    <color name="font_tab">#c4d4ee</color>
+    <color name="font_tab_focused">#ffffff</color>
+    <color name="font_gray2">#aaaaaa</color>
+    <color name="bg_list">#e7f0ff</color>
+    <color name="bg_group_item">#f4f8ff</color>
+    <color name="bg_list_item">#f4f8ff</color>
+    <color name="bg_list_item_focused">#b7ccf1</color>
+</resources>

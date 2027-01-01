@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="queue_mode_popup_style">
+        <item name="android:windowEnterAnimation">@anim/queue_mode_popup</item>
+    </style>
+</resources>
