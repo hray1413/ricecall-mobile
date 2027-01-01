@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_title" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/login_logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" android:layout_marginBottom="30.0dp" android:src="@drawable/ic_launcher" android:contentDescription="Logo" />
+    <EditText android:layout_gravity="center_horizontal" android:id="@id/login_account" android:background="@drawable/bg_input" android:paddingLeft="10.0dp" android:paddingRight="30.0dp" android:layout_width="@dimen/login_input_width_1" android:layout_height="wrap_content" android:text="" android:hint="@string/account" android:singleLine="true" />
+    <EditText android:layout_gravity="center_horizontal" android:id="@id/login_password" android:background="@drawable/bg_input" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="@dimen/login_input_width_1" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="" android:hint="@string/password" android:singleLine="true" android:inputType="textPassword" />
+    <Button android:textSize="19.0sp" android:textColor="@color/white" android:layout_gravity="center_horizontal" android:id="@id/login_enter" android:background="@drawable/bg_title" android:layout_width="@dimen/login_input_width_1" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="登入" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/login_copyright" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/copyright" />
+</LinearLayout>

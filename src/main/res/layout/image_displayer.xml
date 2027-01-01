@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="51.0dp">
+        <Button android:textSize="15.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/image_displayer_left" android:background="@drawable/bg_button" android:paddingLeft="3.0dp" android:layout_width="56.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/screen_padding_horizontal" android:text="@string/back" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <Button android:textSize="15.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/image_displayer_right" android:background="@drawable/bg_button" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginRight="@dimen/screen_padding_horizontal" android:minWidth="56.0dp" android:singleLine="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="20.0sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/image_displayer_middle" android:paddingRight="3.0dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginRight="5.0dp" android:singleLine="true" android:layout_toLeftOf="@id/image_displayer_right" android:layout_toRightOf="@id/image_displayer_left" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <raidcall.views.ImageZoomView android:id="@id/image_displayer_src" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

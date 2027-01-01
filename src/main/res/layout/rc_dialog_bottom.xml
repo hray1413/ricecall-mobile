@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="#e7f0ff" android:paddingLeft="13.0dp" android:paddingTop="6.0dp" android:paddingRight="13.0dp" android:paddingBottom="6.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/rc_dialog_bottom_cancel" android:background="@drawable/bg_button" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="3.0dp" android:text="取消" android:layout_weight="1.0" />
+    <Button android:textSize="15.0sp" android:textColor="@color/white" android:id="@id/rc_dialog_bottom_ok" android:background="@drawable/bg_button" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="確定" android:layout_weight="1.0" />
+</LinearLayout>

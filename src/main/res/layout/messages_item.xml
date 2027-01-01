@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/bg_list" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/messages_item_icon_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_alignParentLeft="true" />
+    <ImageView android:id="@id/messages_item_icon_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_launcher" android:layout_alignParentRight="true" />
+    <TextView android:id="@id/messages_item_text_content" android:padding="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="一会回来，请留言" android:layout_toLeftOf="@id/messages_item_icon_right" android:layout_toRightOf="@id/messages_item_icon_left" />
+</RelativeLayout>

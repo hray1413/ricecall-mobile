@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/single_vg_chatting_message_item_receive_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true">
+        <TextView android:id="@id/single_vg_chatting_message_item_name_receive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="夏天" />
+        <TextView android:id="@id/single_vg_chatting_message_item_timestamp_receive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="09-20 18:17" android:layout_toRightOf="@id/single_vg_chatting_message_item_name_receive" />
+        <TextView android:textColor="@color/black" android:gravity="bottom" android:id="@id/single_vg_chatting_message_item_message_receive" android:background="@drawable/bg_vg_message_receive" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="天氣很好，去吃飯吧" android:maxEms="15" android:layout_below="@id/single_vg_chatting_message_item_name_receive" android:layout_alignLeft="@id/single_vg_chatting_message_item_name_receive" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/single_vg_chatting_message_item_send_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+        <TextView android:id="@id/single_vg_chatting_message_item_timestamp_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="09-20 20:17" />
+        <TextView android:textColor="@color/black" android:gravity="bottom" android:id="@id/single_vg_chatting_message_item_message_send" android:background="@drawable/bg_im_message_send" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="好啊，走吧" android:maxEms="15" android:layout_below="@id/single_vg_chatting_message_item_timestamp_send" android:layout_alignLeft="@id/single_vg_chatting_message_item_timestamp_send" />
+    </RelativeLayout>
+</RelativeLayout>

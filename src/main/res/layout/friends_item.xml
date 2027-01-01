@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_friends_item_xml" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingLeft="15.0dp" android:paddingTop="@dimen/portrait_margin_vertical" android:paddingRight="15.0dp" android:paddingBottom="@dimen/portrait_margin_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/friends_item_icon" android:background="@drawable/bg_item" android:padding="3.0px" android:layout_width="@dimen/friend_portrait_size" android:layout_height="@dimen/friend_portrait_size" android:src="@drawable/ic_launcher" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/font_blue" android:gravity="top" android:id="@id/friends_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/portrait_text_margin" android:layout_marginTop="5.0dp" android:text="未命名" android:singleLine="true" android:layout_toRightOf="@id/friends_item_icon" android:layout_alignTop="@id/friends_item_icon" />
+        <TextView android:textSize="12.0sp" android:textColor="@color/font_gray" android:gravity="bottom" android:id="@id/friends_item_signature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/portrait_text_margin" android:layout_marginBottom="2.0dp" android:text="这人很懒，没留下签名ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc" android:singleLine="true" android:layout_toRightOf="@id/friends_item_icon" android:layout_alignBottom="@id/friends_item_icon" />
+    </RelativeLayout>
+    <ImageView android:id="@id/friends_item_line" android:layout_width="match_parent" android:layout_height="1.0px" android:src="@drawable/line_divider_thin" android:scaleType="fitXY" />
+</LinearLayout>

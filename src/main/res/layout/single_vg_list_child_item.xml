@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#e7f1fe" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingTop="13.0dp" android:paddingRight="10.0dp" android:paddingBottom="13.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/single_vg_list_child_item_indicator" android:paddingLeft="32.0dp" android:paddingRight="14.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/xx" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="13.0sp" android:textColor="#aaaaaa" android:gravity="right" android:id="@id/single_vg_list_child_item_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="[0]" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/single_vg_list_child_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未命名" android:singleLine="true" android:layout_toLeftOf="@id/single_vg_list_child_item_count" android:layout_toRightOf="@id/single_vg_list_child_item_indicator" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/single_vg_list_child_item_line" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/line_group_item_thin" android:scaleType="fitXY" android:adjustViewBounds="true" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="19.0sp" android:textColor="@color/black" android:gravity="left|center" android:id="@id/single_vg_more_popup_soundoff" android:background="@drawable/bg_popup_top_xml" android:paddingLeft="15.0dp" android:paddingTop="25.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="關閉聲音" android:drawableLeft="@drawable/xx" android:drawablePadding="15.0dp" />
+    <TextView android:textSize="19.0sp" android:textColor="@color/black" android:gravity="left|center" android:id="@id/single_vg_more_popup_quit" android:background="@drawable/bg_popup_bottom_xml" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="退出" android:drawableLeft="@drawable/xx" android:drawablePadding="15.0dp" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="#e7f0ff" android:paddingLeft="13.0dp" android:paddingTop="15.0dp" android:paddingRight="13.0dp" android:paddingBottom="14.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/rc_dialog_single_choice_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/xx" android:layout_alignParentRight="true" />
+        <TextView android:textSize="19.0sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/rc_dialog_single_choice_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/rc_dialog_single_choice_icon" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/rc_dialog_single_choice_line" android:layout_width="match_parent" android:layout_height="1.0px" android:src="@drawable/line_divider_thin" android:scaleType="fitXY" />
+</LinearLayout>
