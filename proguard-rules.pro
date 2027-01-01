@@ -1,0 +1,5 @@
+-keep class com.ricecall.app.model.** { *; }
+-keep class raidcall.views.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn io.socket.**
