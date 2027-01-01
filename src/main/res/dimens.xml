@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="login_input_width_1">240.0dp</dimen>
+    <dimen name="login_input_width_2">100.0dp</dimen>
+    <dimen name="login_input_height">50.0dp</dimen>
+    <dimen name="my_portrait_size">36.0dp</dimen>
+    <dimen name="friend_portrait_size">48.0dp</dimen>
+</resources>
