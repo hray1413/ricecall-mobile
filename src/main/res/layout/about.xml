@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/bg_list" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="19.0sp" android:textColor="@color/black" android:gravity="center" android:id="@id/about_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <Button android:textSize="19.0sp" android:textColor="@color/white" android:id="@id/about_close" android:background="@drawable/bg_button" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/close" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>
