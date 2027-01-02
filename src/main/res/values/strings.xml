@@ -172,9 +172,9 @@ Version:6.3.3(1.0.4066.49)"</string>
     <string name="vg_exception_intervalTime">當前房間遊客允許傳送文字訊息時間間隔為%d秒</string>
     <string name="vg_class_mine">我的語音群</string>
     <string name="vg_class_collector">收藏</string>
-    <string name="vg_class_recommend">今日推薦</string>
-    <string name="vg_class_entertaiment">娛樂專區</string>
-    <string name="vg_class_hot">熱門排行</string>
+    <string name="vg_class_recommend">即將推出</string>
+    <string name="vg_class_entertaiment">即將推出</string>
+    <string name="vg_class_hot">即將推出</string>
     <string name="vg_class_recent">最近訪問</string>
     <string name="vg_mic_unspported">排麥功能暫未提供，敬請期待</string>
 </resources>
